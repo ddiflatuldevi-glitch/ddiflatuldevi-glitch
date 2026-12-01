@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Diflatul Devi Oktavia 👋
+Human Resources | Talent Acquisition · South Tangerang, Indonesia
 
-<!--
-**ddiflatuldevi-glitch/ddiflatuldevi-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+HR professional with 5 years of experience and a Bachelor's degree in Psychology.
 
-Here are some ideas to get you started:
+## Selected experience
+**Senior Talent Acquisition, Segari** (Jul 2026 – present)
+- About 190 daily-worker hires per month
+- Built an in-house psychotest platform, a Meta Ads recruitment funnel and a turnover dashboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**HRGA Lead, Toko Kopi Manusia** (Jul 2025 – Aug 2026)
+- Sole HR/GA for about 215 employees across 10 outlets, as the company grew from 5 to 10 branches
+- Built an AI-powered recruitment system on Google Workspace and wrote 10+ SOPs and policies
+
+**HRGA Staff, Service City (Electronic City subsidiary)** (Nov 2023 – Jul 2025)
+- HR administration, BPJS and payroll support for about 260 employees
+
+**Recruitment & Employee Assistance Program, A2S Consulting** (Nov 2021 – Jul 2023)
+- Recruitment, psychological assessments and an EAP for 200+ participants
+
+## Connect
+[LinkedIn](https://linkedin.com/in/diflatuldevi)
